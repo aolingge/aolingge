@@ -47,7 +47,7 @@ I build tools around two things I use often: **learning languages** and **workin
 
 **A German learning map for Chinese speakers.** A1–C1 routes connect listening, speaking, reading and writing with exam choices and preparation for Germany. The resource hub supports filtering, bookmarks and a study plan stored in the browser.
 
-[Study routes](https://github.com/aolingge/deutsch-lernen/blob/main/docs/README.md) · [Resource hub](https://deutsch-lernen-resource-hub.pirostonelsonrx688.workers.dev/)
+[Study routes](https://github.com/aolingge/deutsch-lernen/blob/main/docs/README.md) · [Resource hub](https://deutsch-lernen-resource-hub.pirostonelsonrx688.workers.dev/) · [English guide](https://github.com/aolingge/deutsch-lernen/blob/main/README.en.md)
 
 ### Developer tools
 

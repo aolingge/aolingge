@@ -47,7 +47,7 @@
 
 **面向中文学习者的德语学习地图。** 将 A1–C1 路线、听说读写训练、考试选择与赴德准备串起来。在线资料站支持筛选、收藏，以及保存在浏览器里的学习计划。
 
-[学习路线](https://github.com/aolingge/deutsch-lernen/blob/main/docs/README.md) · [在线学习站](https://deutsch-lernen-resource-hub.pirostonelsonrx688.workers.dev/)
+[学习路线](https://github.com/aolingge/deutsch-lernen/blob/main/docs/README.md) · [在线学习站](https://deutsch-lernen-resource-hub.pirostonelsonrx688.workers.dev/) · [English guide](https://github.com/aolingge/deutsch-lernen/blob/main/README.en.md)
 
 ### 开发工具
 
