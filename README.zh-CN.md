@@ -78,6 +78,8 @@
 | [qingjian-german](https://github.com/aolingge/qingjian-german) | 基于上游青简输入法的 fork，补充汉德释义、词汇等级、生成工具和验证记录。 | [德语扩展说明](https://github.com/aolingge/qingjian-german/blob/german/german/README.md) |
 | [agent-run-trace-pack](https://github.com/aolingge/agent-run-trace-pack) | 包装本地命令，记录脱敏输出、退出状态、Git 状态和可审查的执行报告。 | [快速开始](https://github.com/aolingge/agent-run-trace-pack#quick-start) |
 | [agent-secret-guard-action](https://github.com/aolingge/agent-secret-guard-action) | 用小型、固定版本的封装把扫描器接入 GitHub Actions。 | [工作流示例](https://github.com/aolingge/agent-secret-guard-action#quick-start) |
+| [deutschcode](https://github.com/aolingge/deutschcode) | 人工智能导论学习项目：29 堂交互式中文课程、224 页 PDF 教材和 59 份带详细中文注释的实验副本。 | [使用手册](https://github.com/aolingge/deutschcode#readme) |
+| [feiyu-assistant](https://github.com/aolingge/feiyu-assistant) | DSH 的 B 站助手插件：整理视频资料与个人记录，账号写操作先预览、再确认执行。 | [项目说明](https://github.com/aolingge/feiyu-assistant#readme) |
 | [open-source-portfolio](https://github.com/aolingge/open-source-portfolio) | React + Vite 中英双语作品集，包含项目介绍与 GitHub Pages 部署。 | [在线作品集](https://aolingge.github.io/open-source-portfolio/) |
 | [.github](https://github.com/aolingge/.github) | 为采用默认配置的仓库提供共享社区模板与贡献规范。 | [默认文件说明](https://github.com/aolingge/.github#what-belongs-here) |
 | [aolingge](https://github.com/aolingge/aolingge) | 当前双语个人主页、项目目录与原创视觉素材。 | [English](README.md) |
@@ -86,7 +88,7 @@
 
 做小而实用的工具，写清安装步骤，用真实截图和实际检查说明功能。公开示例不含凭据与私人数据；各项目文档分别说明运行条件和能力边界。
 
-**语言与工具：** JavaScript / TypeScript · Python · Node.js · Java / Spring Boot · PowerShell
+**语言与工具：** JavaScript / TypeScript · Python · Rust · Node.js · Java / Spring Boot · PowerShell
 
 ## 联系
 

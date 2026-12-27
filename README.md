@@ -78,6 +78,8 @@ The projects above are the main entry points. These repositories complete the pu
 | [qingjian-german](https://github.com/aolingge/qingjian-german) | German glossary and vocabulary-level support in a fork of the upstream Qingjian input method; generation tools and verification notes. | [German contribution](https://github.com/aolingge/qingjian-german/blob/german/german/README.md) |
 | [agent-run-trace-pack](https://github.com/aolingge/agent-run-trace-pack) | Wrap a local command and collect redacted output, exit status, Git state and reviewable reports. | [Quick start](https://github.com/aolingge/agent-run-trace-pack#quick-start) |
 | [agent-secret-guard-action](https://github.com/aolingge/agent-secret-guard-action) | Add the scanner to GitHub Actions through a small, versioned wrapper. | [Workflow example](https://github.com/aolingge/agent-secret-guard-action#quick-start) |
+| [deutschcode](https://github.com/aolingge/deutschcode) | An introduction to AI in Chinese: 29 interactive lessons, a 224-page PDF textbook and 59 annotated lab notebooks. | [Course guide](https://github.com/aolingge/deutschcode#readme) |
+| [feiyu-assistant](https://github.com/aolingge/feiyu-assistant) | A Bilibili assistant plugin for DSH: organizes video material, keeps personal notes and previews account actions before confirmation. | [README](https://github.com/aolingge/feiyu-assistant#readme) |
 | [open-source-portfolio](https://github.com/aolingge/open-source-portfolio) | English/Chinese React + Vite portfolio with project context and GitHub Pages deployment. | [Live portfolio](https://aolingge.github.io/open-source-portfolio/) |
 | [.github](https://github.com/aolingge/.github) | Shared community templates and contribution defaults for repositories that use them. | [Defaults](https://github.com/aolingge/.github#what-belongs-here) |
 | [aolingge](https://github.com/aolingge/aolingge) | This bilingual profile, project directory and original visual assets. | [简体中文](README.zh-CN.md) |
@@ -86,7 +88,7 @@ The projects above are the main entry points. These repositories complete the pu
 
 Small, useful tools. Clear setup instructions. Real screenshots and checks that show what works. Public examples stay free of credentials and private data; each project's README describes its own requirements and limits.
 
-**Languages & tools:** JavaScript / TypeScript · Python · Node.js · Java / Spring Boot · PowerShell
+**Languages & tools:** JavaScript / TypeScript · Python · Rust · Node.js · Java / Spring Boot · PowerShell
 
 ## Contact
 
